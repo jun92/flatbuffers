@@ -72,7 +72,7 @@ jobs:
           dotnet pack net/FlatBuffers/Google.FlatBuffers.csproj \
             -c Release \
             -o ./nupkgs \
-            -p:PackageId=Jun92.FlatBuffers \
+            -p:PackageId=Syncnet.FlatBuffers \
             -p:PackageVersion=${{ needs.prepare.outputs.version }} \
             -p:RepositoryUrl=https://github.com/${{ github.repository }}
 
